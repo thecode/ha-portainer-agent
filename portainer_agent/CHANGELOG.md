@@ -3,8 +3,9 @@
 The add-on version matches the Portainer agent version. See the
 [Portainer release notes](https://github.com/portainer/portainer/releases).
 
-## Unreleased
+## 2.45.5
 
+- Update Portainer agent to 2.45.5 ([release notes](https://github.com/portainer/portainer/releases/tag/2.45.5))
 - Fix the agent's lookup of its own container (startup warning "No such container")
 - The `log_level` option now sets the agent's log level
 - Add a watchdog that restarts the add-on if the agent stops answering on port 9001
